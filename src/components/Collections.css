@@ -1,0 +1,57 @@
+.collections-section {
+  background-color: var(--bg-color);
+  text-align: center;
+}
+
+.collections-subtitle {
+  max-width: 600px;
+  margin: 0 auto 4rem auto;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.brand-card {
+  padding: 3rem 2rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  min-height: 200px;
+}
+
+.brand-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(9, 20, 19, 0.7);
+  z-index: 1;
+  transition: background-color 0.3s ease;
+}
+
+.brand-card:hover .brand-overlay {
+  background-color: rgba(40, 90, 72, 0.4);
+}
+
+.brand-card h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--accent-color);
+  text-transform: uppercase;
+  z-index: 2;
+  position: relative;
+}
